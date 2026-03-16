@@ -1,0 +1,9 @@
+try:
+    open('a' ,'r')
+except Exception as a :
+    print(a)
+
+try:
+    1 / 0
+except Exception as e:
+    print(e)
